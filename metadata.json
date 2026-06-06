@@ -1,0 +1,6 @@
+{
+  "name": "FitUp image setUp",
+  "description": "Branded tool for FitUp fashion and e-commerce. Convert product images to JPG and optimize them to 80-100KB locally in your browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
